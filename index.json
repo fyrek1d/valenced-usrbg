@@ -27,7 +27,7 @@
         },
         "1.0.1": {
           "url": "https://fyrek1d.github.io/valenced-usrbg/pool/fyrek1d.usrbg@1.0.1.zip",
-          "sha256": "c13e137f25e4108f1ffa5fb5619f7b9ea4fa9f2c310b8392d36d9d4b4bc4a095",
+          "sha256": "62b1cac769cb4ee4ac84e1dd002a001f3970f08817370310d3708811108c07fb",
           "size": 3082,
           "dependencies": {
             "valenced.api": {
