@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "USRBG",
+  "description": "USRBG profile banners for Valenced on Discord mobile.",
+  "plugins": {
+    "fyrek1d.usrbg": {
+      "name": "USRBG",
+      "description": "Show custom profile banners from the USRBG database. The database is cached locally and refreshed in the background.",
+      "author": "fyrek1d",
+      "icon": "ImageIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://fyrek1d.github.io/valenced-usrbg/pool/fyrek1d.usrbg@1.0.0.zip",
+          "sha256": "37bc88e0918dbe5786afaf1f60c52bb8d28dada59375a5ffbad01017e7167037",
+          "size": 3030,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1.0.0 <2"
+            },
+            "discord": {
+              "version": ">=355.0"
+            }
+          }
+        }
+      }
+    }
+  }
+}
