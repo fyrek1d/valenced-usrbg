@@ -6,7 +6,7 @@ while keeping real Nitro banners first by default.
 
 - Plugin ID: `fyrek1d.usrbg`
 - Requires `valenced.api >=1.0.0 <2`
-- Requires Discord `>=355.0`
+- Works with any Discord version your Valenced release supports
 - Repository: <https://github.com/fyrek1d/valenced-usrbg>
 - Plugin repository URL: <https://fyrek1d.github.io/valenced-usrbg>
 
@@ -20,7 +20,7 @@ In Valenced: **Settings > Valenced > Plugins** → settings gear → add
 
 ### Sideload
 
-1. Download `fyrek1d.usrbg@1.0.1.zip` from
+1. Download `fyrek1d.usrbg@1.0.2.zip` from
    [`pool/`](https://github.com/fyrek1d/valenced-usrbg/tree/gh-pages/pool).
 2. Open **Settings > Valenced > Plugins**.
 3. Settings gear → **Advanced → Install from file**, and pick the ZIP.
