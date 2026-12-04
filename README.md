@@ -20,11 +20,16 @@ In Valenced: **Settings > Valenced > Plugins** → settings gear → add
 
 ### Sideload
 
-1. Download `fyrek1d.usrbg@1.0.0.zip` from
+1. Download `fyrek1d.usrbg@1.0.1.zip` from
    [`pool/`](https://github.com/fyrek1d/valenced-usrbg/tree/gh-pages/pool).
 2. Open **Settings > Valenced > Plugins**.
 3. Settings gear → **Advanced → Install from file**, and pick the ZIP.
 4. Enable the plugin.
+
+If tapping **Install from file** and picking the ZIP shows no dialog at all, the
+file never reached Valenced: the picker only accepts `application/zip` files.
+Download the ZIP with your phone's browser and pick it from **Downloads** in
+the system file picker, or use the repository URL above instead.
 
 Sideloaded plugins do not receive repository updates.
 
