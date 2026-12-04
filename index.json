@@ -9,13 +9,26 @@
       "author": "fyrek1d",
       "icon": "ImageIcon",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       },
       "versions": {
         "1.0.0": {
           "url": "https://fyrek1d.github.io/valenced-usrbg/pool/fyrek1d.usrbg@1.0.0.zip",
           "sha256": "37bc88e0918dbe5786afaf1f60c52bb8d28dada59375a5ffbad01017e7167037",
           "size": 3030,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1.0.0 <2"
+            },
+            "discord": {
+              "version": ">=355.0"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://fyrek1d.github.io/valenced-usrbg/pool/fyrek1d.usrbg@1.0.1.zip",
+          "sha256": "c13e137f25e4108f1ffa5fb5619f7b9ea4fa9f2c310b8392d36d9d4b4bc4a095",
+          "size": 3082,
           "dependencies": {
             "valenced.api": {
               "version": ">=1.0.0 <2"
